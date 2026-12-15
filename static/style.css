@@ -16,8 +16,14 @@ body {
     margin: auto;
 }
 
+header {
+    margin-bottom: 30px;
+}
+
 h1 {
+color: #285943;
    margin-bottom: 10px;
+   font-size: 32px;
 }
 
 .tarefas {
@@ -28,7 +34,24 @@ h1 {
     box-shadow: o 3px 12px rgba(0, 0, 0, 0);
 }
 
+header p {
+    color: #667085;
+}
+
 h2 {
     margin-bottom: 15px;
 }
 
+.mensagem-vazia {
+    background: #f8faf9;
+    border: 1px dashed #b7c9bd;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    color: #667085;
+}
+
+.mensagem-vazia p + p {
+    margin-top: 8px;
+    font-size: 14px;
+}
