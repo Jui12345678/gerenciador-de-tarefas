@@ -17,10 +17,29 @@
         <section class="tarefas">
             <h2>Minhas tarefas</h2>
 
-            <div class="mensagem-vazia">
-                <p>Nenhuma tarefa cadastrada ainda.</p>
-                <p>Em breve você poderá organizar suas atividades aqui!</p>
-            </div>
+
+            <form action="{{ url_for('adicionar') }}" method="POST">
+                <input
+                    type="text"
+                    name="descricao"
+                    placeholder="Digite uma tarefa..."
+                    required
+                >
+                <button type="submit">Adicionar tarefa</button>
+            </form>
+
+            {% if tarefas %}
+                <ul>
+                    {% for tarefa in tarefas %}
+                        <li>{{ tarefa.descricao }}</li>
+                    {% endfor %}
+                </ul>
+            {% else %}
+                <div class="mensagem-vazia">
+                    <p>Nenhuma tarefa cadastrada ainda.</p>
+                    <p>Adicione sua primeira tarefa acima!</p>
+                </div>
+            {% endif %}
         </section>
     </main>
 </body>

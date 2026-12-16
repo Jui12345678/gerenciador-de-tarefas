@@ -55,3 +55,43 @@ h2 {
     margin-top: 8px;
     font-size: 14px;
 }
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #d0d5dd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+button {
+    background: #285943;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #1e4432;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    background: #f8faf9;
+    border: 1px solid #e4ebe6;
+    padding: 14px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
